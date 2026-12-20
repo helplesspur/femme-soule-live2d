@@ -1,0 +1,3127 @@
+{
+  "schema": 2,
+  "modelName": "lop-demon-maid-nb3-native-rgba-2k",
+  "version": "1.1.0",
+  "headPivot": [
+    871.5,
+    513.6
+  ],
+  "neckPivot": [
+    871.5,
+    541.6
+  ],
+  "eyeLCenter": [
+    940.9,
+    364.85
+  ],
+  "eyeRCenter": [
+    792.44,
+    364.91
+  ],
+  "mouthCenter": [
+    868.01,
+    465.64
+  ],
+  "bust": {
+    "left": [
+      952,
+      788
+    ],
+    "right": [
+      778,
+      788
+    ],
+    "radius": [
+      112,
+      108
+    ],
+    "amount": 1.2
+  },
+  "head9Axis": {
+    "version": 1,
+    "parallaxScale": 1,
+    "deformers": [
+      {
+        "id": "head_head",
+        "parts": [
+          "prop_hat_horn_R",
+          "prop_hat_horn_L",
+          "face_base"
+        ],
+        "bounds": {
+          "x": 585,
+          "y": 72,
+          "w": 561,
+          "h": 464
+        },
+        "center": {
+          "dx": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "dy": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "dx": [
+            0.5,
+            -5.72,
+            -10,
+            -10,
+            0.5,
+            -5.72,
+            -10,
+            -10,
+            -2.17,
+            -8.39,
+            -12.67,
+            -12.67,
+            -7.5,
+            -13.72,
+            -18,
+            -18
+          ],
+          "dy": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "right": {
+          "dx": [
+            10,
+            10,
+            5.72,
+            -0.5,
+            10,
+            10,
+            5.72,
+            -0.5,
+            12.67,
+            12.67,
+            8.39,
+            2.17,
+            18,
+            18,
+            13.72,
+            7.5
+          ],
+          "dy": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "up": {
+          "dx": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "dy": [
+            -12.85,
+            -15.65,
+            -15.65,
+            -12.85,
+            -8.18,
+            -10.98,
+            -10.98,
+            -8.18,
+            -3.52,
+            -6.32,
+            -6.32,
+            -3.52,
+            1.15,
+            -1.65,
+            -1.65,
+            1.15
+          ]
+        },
+        "down": {
+          "dx": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "dy": [
+            12.85,
+            15.65,
+            15.65,
+            12.85,
+            8.18,
+            10.98,
+            10.98,
+            8.18,
+            3.52,
+            6.32,
+            6.32,
+            3.52,
+            -1.15,
+            1.65,
+            1.65,
+            -1.15
+          ]
+        },
+        "upLeft": {
+          "dx": [
+            0.5,
+            -5.72,
+            -10,
+            -10,
+            0.5,
+            -5.72,
+            -10,
+            -10,
+            -2.17,
+            -8.39,
+            -12.67,
+            -12.67,
+            -7.5,
+            -13.72,
+            -18,
+            -18
+          ],
+          "dy": [
+            -12.85,
+            -15.65,
+            -15.65,
+            -12.85,
+            -8.18,
+            -10.98,
+            -10.98,
+            -8.18,
+            -3.52,
+            -6.32,
+            -6.32,
+            -3.52,
+            1.15,
+            -1.65,
+            -1.65,
+            1.15
+          ]
+        },
+        "upRight": {
+          "dx": [
+            10,
+            10,
+            5.72,
+            -0.5,
+            10,
+            10,
+            5.72,
+            -0.5,
+            12.67,
+            12.67,
+            8.39,
+            2.17,
+            18,
+            18,
+            13.72,
+            7.5
+          ],
+          "dy": [
+            -12.85,
+            -15.65,
+            -15.65,
+            -12.85,
+            -8.18,
+            -10.98,
+            -10.98,
+            -8.18,
+            -3.52,
+            -6.32,
+            -6.32,
+            -3.52,
+            1.15,
+            -1.65,
+            -1.65,
+            1.15
+          ]
+        },
+        "downLeft": {
+          "dx": [
+            0.5,
+            -5.72,
+            -10,
+            -10,
+            0.5,
+            -5.72,
+            -10,
+            -10,
+            -2.17,
+            -8.39,
+            -12.67,
+            -12.67,
+            -7.5,
+            -13.72,
+            -18,
+            -18
+          ],
+          "dy": [
+            12.85,
+            15.65,
+            15.65,
+            12.85,
+            8.18,
+            10.98,
+            10.98,
+            8.18,
+            3.52,
+            6.32,
+            6.32,
+            3.52,
+            -1.15,
+            1.65,
+            1.65,
+            -1.15
+          ]
+        },
+        "downRight": {
+          "dx": [
+            10,
+            10,
+            5.72,
+            -0.5,
+            10,
+            10,
+            5.72,
+            -0.5,
+            12.67,
+            12.67,
+            8.39,
+            2.17,
+            18,
+            18,
+            13.72,
+            7.5
+          ],
+          "dy": [
+            12.85,
+            15.65,
+            15.65,
+            12.85,
+            8.18,
+            10.98,
+            10.98,
+            8.18,
+            3.52,
+            6.32,
+            6.32,
+            3.52,
+            -1.15,
+            1.65,
+            1.65,
+            -1.15
+          ]
+        }
+      },
+      {
+        "id": "head_face",
+        "parts": [
+          "nose",
+          "eye_R_sclera",
+          "eye_L_sclera",
+          "eye_R_iris",
+          "eye_L_iris",
+          "eye_L_highlight_sub",
+          "eye_L_highlight_main",
+          "eye_R_starry",
+          "eye_L_starry",
+          "eye_R_lashes_lower",
+          "eye_L_lashes_lower",
+          "eye_R_lashes_upper",
+          "eye_L_lashes_upper",
+          "eye_R_crease",
+          "eye_L_crease",
+          "eye_R_closed",
+          "eye_L_closed",
+          "mouth_cavity",
+          "mouth_tongue",
+          "mouth_teeth",
+          "mouth_lip_open",
+          "mouth_pout",
+          "mouth_closed",
+          "brow_R",
+          "brow_L",
+          "expr_surprised",
+          "expr_happy_xd",
+          "expr_disgust",
+          "expr_craving",
+          "expr_cheer",
+          "expr_cheers_dizzy",
+          "expr_drink_shot",
+          "expr_cheers_happy",
+          "expr_tipsy_smug",
+          "expr_dizzy_flail",
+          "expr_panic_claws",
+          "expr_vibe_pump",
+          "expr_smile_behind",
+          "expr_soul_drain"
+        ],
+        "bounds": {
+          "x": 665,
+          "y": 198,
+          "w": 414,
+          "h": 1145
+        },
+        "center": {
+          "dx": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "dy": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "dx": [
+            -14.5,
+            -18.94,
+            -22,
+            -22,
+            -14.5,
+            -18.94,
+            -22,
+            -22,
+            -15.83,
+            -20.28,
+            -23.33,
+            -23.33,
+            -18.5,
+            -22.94,
+            -26,
+            -26
+          ],
+          "dy": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "right": {
+          "dx": [
+            22,
+            22,
+            18.94,
+            14.5,
+            22,
+            22,
+            18.94,
+            14.5,
+            23.33,
+            23.33,
+            20.28,
+            15.83,
+            26,
+            26,
+            22.94,
+            18.5
+          ],
+          "dy": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "up": {
+          "dx": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "dy": [
+            -16.7,
+            -22.3,
+            -22.3,
+            -16.7,
+            -13.37,
+            -18.97,
+            -18.97,
+            -13.37,
+            -10.03,
+            -15.63,
+            -15.63,
+            -10.03,
+            -6.7,
+            -12.3,
+            -12.3,
+            -6.7
+          ]
+        },
+        "down": {
+          "dx": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "dy": [
+            16.7,
+            22.3,
+            22.3,
+            16.7,
+            13.37,
+            18.97,
+            18.97,
+            13.37,
+            10.03,
+            15.63,
+            15.63,
+            10.03,
+            6.7,
+            12.3,
+            12.3,
+            6.7
+          ]
+        },
+        "upLeft": {
+          "dx": [
+            -14.5,
+            -18.94,
+            -22,
+            -22,
+            -14.5,
+            -18.94,
+            -22,
+            -22,
+            -15.83,
+            -20.28,
+            -23.33,
+            -23.33,
+            -18.5,
+            -22.94,
+            -26,
+            -26
+          ],
+          "dy": [
+            -16.7,
+            -22.3,
+            -22.3,
+            -16.7,
+            -13.37,
+            -18.97,
+            -18.97,
+            -13.37,
+            -10.03,
+            -15.63,
+            -15.63,
+            -10.03,
+            -6.7,
+            -12.3,
+            -12.3,
+            -6.7
+          ]
+        },
+        "upRight": {
+          "dx": [
+            22,
+            22,
+            18.94,
+            14.5,
+            22,
+            22,
+            18.94,
+            14.5,
+            23.33,
+            23.33,
+            20.28,
+            15.83,
+            26,
+            26,
+            22.94,
+            18.5
+          ],
+          "dy": [
+            -16.7,
+            -22.3,
+            -22.3,
+            -16.7,
+            -13.37,
+            -18.97,
+            -18.97,
+            -13.37,
+            -10.03,
+            -15.63,
+            -15.63,
+            -10.03,
+            -6.7,
+            -12.3,
+            -12.3,
+            -6.7
+          ]
+        },
+        "downLeft": {
+          "dx": [
+            -14.5,
+            -18.94,
+            -22,
+            -22,
+            -14.5,
+            -18.94,
+            -22,
+            -22,
+            -15.83,
+            -20.28,
+            -23.33,
+            -23.33,
+            -18.5,
+            -22.94,
+            -26,
+            -26
+          ],
+          "dy": [
+            16.7,
+            22.3,
+            22.3,
+            16.7,
+            13.37,
+            18.97,
+            18.97,
+            13.37,
+            10.03,
+            15.63,
+            15.63,
+            10.03,
+            6.7,
+            12.3,
+            12.3,
+            6.7
+          ]
+        },
+        "downRight": {
+          "dx": [
+            22,
+            22,
+            18.94,
+            14.5,
+            22,
+            22,
+            18.94,
+            14.5,
+            23.33,
+            23.33,
+            20.28,
+            15.83,
+            26,
+            26,
+            22.94,
+            18.5
+          ],
+          "dy": [
+            16.7,
+            22.3,
+            22.3,
+            16.7,
+            13.37,
+            18.97,
+            18.97,
+            13.37,
+            10.03,
+            15.63,
+            15.63,
+            10.03,
+            6.7,
+            12.3,
+            12.3,
+            6.7
+          ]
+        }
+      },
+      {
+        "id": "head_hair",
+        "parts": [
+          "back_hair",
+          "hair_side_R",
+          "hair_side_L",
+          "hair_bangs"
+        ],
+        "bounds": {
+          "x": 430,
+          "y": 56,
+          "w": 871,
+          "h": 996
+        },
+        "center": {
+          "dx": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "dy": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "dx": [
+            -7,
+            -12.33,
+            -16,
+            -16,
+            -7,
+            -12.33,
+            -16,
+            -16,
+            -8,
+            -13.33,
+            -17,
+            -17,
+            -10,
+            -15.33,
+            -19,
+            -19
+          ],
+          "dy": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "right": {
+          "dx": [
+            16,
+            16,
+            12.33,
+            7,
+            16,
+            16,
+            12.33,
+            7,
+            17,
+            17,
+            13.33,
+            8,
+            19,
+            19,
+            15.33,
+            10
+          ],
+          "dy": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "up": {
+          "dx": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "dy": [
+            -14.45,
+            -18.49,
+            -18.49,
+            -14.45,
+            -10.45,
+            -14.49,
+            -14.49,
+            -10.45,
+            -6.45,
+            -10.49,
+            -10.49,
+            -6.45,
+            -2.45,
+            -6.49,
+            -6.49,
+            -2.45
+          ]
+        },
+        "down": {
+          "dx": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "dy": [
+            14.45,
+            18.49,
+            18.49,
+            14.45,
+            10.45,
+            14.49,
+            14.49,
+            10.45,
+            6.45,
+            10.49,
+            10.49,
+            6.45,
+            2.45,
+            6.49,
+            6.49,
+            2.45
+          ]
+        },
+        "upLeft": {
+          "dx": [
+            -7,
+            -12.33,
+            -16,
+            -16,
+            -7,
+            -12.33,
+            -16,
+            -16,
+            -8,
+            -13.33,
+            -17,
+            -17,
+            -10,
+            -15.33,
+            -19,
+            -19
+          ],
+          "dy": [
+            -14.45,
+            -18.49,
+            -18.49,
+            -14.45,
+            -10.45,
+            -14.49,
+            -14.49,
+            -10.45,
+            -6.45,
+            -10.49,
+            -10.49,
+            -6.45,
+            -2.45,
+            -6.49,
+            -6.49,
+            -2.45
+          ]
+        },
+        "upRight": {
+          "dx": [
+            16,
+            16,
+            12.33,
+            7,
+            16,
+            16,
+            12.33,
+            7,
+            17,
+            17,
+            13.33,
+            8,
+            19,
+            19,
+            15.33,
+            10
+          ],
+          "dy": [
+            -14.45,
+            -18.49,
+            -18.49,
+            -14.45,
+            -10.45,
+            -14.49,
+            -14.49,
+            -10.45,
+            -6.45,
+            -10.49,
+            -10.49,
+            -6.45,
+            -2.45,
+            -6.49,
+            -6.49,
+            -2.45
+          ]
+        },
+        "downLeft": {
+          "dx": [
+            -7,
+            -12.33,
+            -16,
+            -16,
+            -7,
+            -12.33,
+            -16,
+            -16,
+            -8,
+            -13.33,
+            -17,
+            -17,
+            -10,
+            -15.33,
+            -19,
+            -19
+          ],
+          "dy": [
+            14.45,
+            18.49,
+            18.49,
+            14.45,
+            10.45,
+            14.49,
+            14.49,
+            10.45,
+            6.45,
+            10.49,
+            10.49,
+            6.45,
+            2.45,
+            6.49,
+            6.49,
+            2.45
+          ]
+        },
+        "downRight": {
+          "dx": [
+            16,
+            16,
+            12.33,
+            7,
+            16,
+            16,
+            12.33,
+            7,
+            17,
+            17,
+            13.33,
+            8,
+            19,
+            19,
+            15.33,
+            10
+          ],
+          "dy": [
+            14.45,
+            18.49,
+            18.49,
+            14.45,
+            10.45,
+            14.49,
+            14.49,
+            10.45,
+            6.45,
+            10.49,
+            10.49,
+            6.45,
+            2.45,
+            6.49,
+            6.49,
+            2.45
+          ]
+        }
+      },
+      {
+        "id": "head_accessory",
+        "parts": [
+          "head_fin_R",
+          "head_fin_L"
+        ],
+        "bounds": {
+          "x": 296,
+          "y": 237,
+          "w": 1140,
+          "h": 324
+        },
+        "center": {
+          "dx": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "dy": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "left": {
+          "dx": [
+            20,
+            16.44,
+            14,
+            14,
+            20,
+            16.44,
+            14,
+            14,
+            20,
+            16.44,
+            14,
+            14,
+            20,
+            16.44,
+            14,
+            14
+          ],
+          "dy": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "right": {
+          "dx": [
+            -14,
+            -14,
+            -16.44,
+            -20,
+            -14,
+            -14,
+            -16.44,
+            -20,
+            -14,
+            -14,
+            -16.44,
+            -20,
+            -14,
+            -14,
+            -16.44,
+            -20
+          ],
+          "dy": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "up": {
+          "dx": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "dy": [
+            2.15,
+            5.57,
+            5.57,
+            2.15,
+            5.48,
+            8.91,
+            8.91,
+            5.48,
+            8.82,
+            12.24,
+            12.24,
+            8.82,
+            12.15,
+            15.57,
+            15.57,
+            12.15
+          ]
+        },
+        "down": {
+          "dx": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "dy": [
+            -2.15,
+            -5.57,
+            -5.57,
+            -2.15,
+            -5.48,
+            -8.91,
+            -8.91,
+            -5.48,
+            -8.82,
+            -12.24,
+            -12.24,
+            -8.82,
+            -12.15,
+            -15.57,
+            -15.57,
+            -12.15
+          ]
+        },
+        "upLeft": {
+          "dx": [
+            20,
+            16.44,
+            14,
+            14,
+            20,
+            16.44,
+            14,
+            14,
+            20,
+            16.44,
+            14,
+            14,
+            20,
+            16.44,
+            14,
+            14
+          ],
+          "dy": [
+            2.15,
+            5.57,
+            5.57,
+            2.15,
+            5.48,
+            8.91,
+            8.91,
+            5.48,
+            8.82,
+            12.24,
+            12.24,
+            8.82,
+            12.15,
+            15.57,
+            15.57,
+            12.15
+          ]
+        },
+        "upRight": {
+          "dx": [
+            -14,
+            -14,
+            -16.44,
+            -20,
+            -14,
+            -14,
+            -16.44,
+            -20,
+            -14,
+            -14,
+            -16.44,
+            -20,
+            -14,
+            -14,
+            -16.44,
+            -20
+          ],
+          "dy": [
+            2.15,
+            5.57,
+            5.57,
+            2.15,
+            5.48,
+            8.91,
+            8.91,
+            5.48,
+            8.82,
+            12.24,
+            12.24,
+            8.82,
+            12.15,
+            15.57,
+            15.57,
+            12.15
+          ]
+        },
+        "downLeft": {
+          "dx": [
+            20,
+            16.44,
+            14,
+            14,
+            20,
+            16.44,
+            14,
+            14,
+            20,
+            16.44,
+            14,
+            14,
+            20,
+            16.44,
+            14,
+            14
+          ],
+          "dy": [
+            -2.15,
+            -5.57,
+            -5.57,
+            -2.15,
+            -5.48,
+            -8.91,
+            -8.91,
+            -5.48,
+            -8.82,
+            -12.24,
+            -12.24,
+            -8.82,
+            -12.15,
+            -15.57,
+            -15.57,
+            -12.15
+          ]
+        },
+        "downRight": {
+          "dx": [
+            -14,
+            -14,
+            -16.44,
+            -20,
+            -14,
+            -14,
+            -16.44,
+            -20,
+            -14,
+            -14,
+            -16.44,
+            -20,
+            -14,
+            -14,
+            -16.44,
+            -20
+          ],
+          "dy": [
+            -2.15,
+            -5.57,
+            -5.57,
+            -2.15,
+            -5.48,
+            -8.91,
+            -8.91,
+            -5.48,
+            -8.82,
+            -12.24,
+            -12.24,
+            -8.82,
+            -12.15,
+            -15.57,
+            -15.57,
+            -12.15
+          ]
+        }
+      }
+    ]
+  },
+  "canvasWidth": 1752,
+  "canvasHeight": 2336,
+  "parts": [
+    {
+      "id": "tail",
+      "name": "Demon Tail",
+      "nameZh": "恶魔尾",
+      "group": "accessory",
+      "zIndex": 0,
+      "pivot": [
+        905,
+        1310.02
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "./characters/lop-demon-maid/parts/tail.png",
+      "bounds": {
+        "x": 830,
+        "y": 1258,
+        "w": 625,
+        "h": 867
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "back_hair",
+      "name": "Back Hair",
+      "nameZh": "后发",
+      "group": "hair",
+      "zIndex": 1,
+      "pivot": [
+        871.5,
+        287.6
+      ],
+      "meshCols": 16,
+      "meshRows": 14,
+      "src": "./characters/lop-demon-maid/parts/back_hair.png",
+      "bounds": {
+        "x": 430,
+        "y": 72,
+        "w": 871,
+        "h": 980
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_R",
+      "name": "Right Arm",
+      "nameZh": "右臂",
+      "group": "body",
+      "zIndex": 2,
+      "pivot": [
+        698,
+        668
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/lop-demon-maid/parts/arm_R.png",
+      "bounds": {
+        "x": 316,
+        "y": 577,
+        "w": 435,
+        "h": 710
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_L",
+      "name": "Left Arm",
+      "nameZh": "左臂",
+      "group": "body",
+      "zIndex": 3,
+      "pivot": [
+        1042,
+        668
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/lop-demon-maid/parts/arm_L.png",
+      "bounds": {
+        "x": 982,
+        "y": 577,
+        "w": 435,
+        "h": 710
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "leg_R",
+      "name": "Right Straight Leg",
+      "nameZh": "右腿(站立)",
+      "group": "body",
+      "zIndex": 4,
+      "pivot": [
+        775,
+        1260
+      ],
+      "meshCols": 10,
+      "meshRows": 16,
+      "src": "./characters/lop-demon-maid/parts/leg_R.png",
+      "bounds": {
+        "x": 650,
+        "y": 971,
+        "w": 220,
+        "h": 1313
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "leg_L",
+      "name": "Left Straight Leg",
+      "nameZh": "左腿(站立)",
+      "group": "body",
+      "zIndex": 5,
+      "pivot": [
+        957,
+        1260
+      ],
+      "meshCols": 10,
+      "meshRows": 16,
+      "src": "./characters/lop-demon-maid/parts/leg_L.png",
+      "bounds": {
+        "x": 862,
+        "y": 971,
+        "w": 221,
+        "h": 1313
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "leg_bent_R",
+      "name": "Right Bent Catwalk Leg",
+      "nameZh": "右腿(屈膝迈步)",
+      "group": "body",
+      "zIndex": 6,
+      "pivot": [
+        775,
+        1260
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/lop-demon-maid/parts/leg_bent_R.png",
+      "bounds": {
+        "x": 651,
+        "y": 1176,
+        "w": 213,
+        "h": 974
+      },
+      "visible": false,
+      "opacity": 1
+    },
+    {
+      "id": "leg_bent_L",
+      "name": "Left Bent Catwalk Leg",
+      "nameZh": "左腿(屈膝迈步)",
+      "group": "body",
+      "zIndex": 7,
+      "pivot": [
+        957,
+        1260
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/lop-demon-maid/parts/leg_bent_L.png",
+      "bounds": {
+        "x": 874,
+        "y": 1175,
+        "w": 210,
+        "h": 974
+      },
+      "visible": false,
+      "opacity": 1
+    },
+    {
+      "id": "body_inner",
+      "name": "Upper Body & Neck",
+      "nameZh": "上半身与颈部",
+      "group": "body",
+      "zIndex": 8,
+      "pivot": [
+        871.5,
+        983.4
+      ],
+      "meshCols": 16,
+      "meshRows": 24,
+      "src": "./characters/lop-demon-maid/parts/body_inner.png",
+      "bounds": {
+        "x": 666,
+        "y": 482,
+        "w": 399,
+        "h": 545
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "neck_shadow",
+      "name": "Neck Shadow",
+      "nameZh": "颈部阴影",
+      "group": "body",
+      "zIndex": 9,
+      "pivot": [
+        875.5,
+        542
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/lop-demon-maid/parts/neck_shadow.png",
+      "bounds": {
+        "x": 795,
+        "y": 492,
+        "w": 161,
+        "h": 100
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "body_inner"
+    },
+    {
+      "id": "skirt_pleated",
+      "name": "Pleated Skirt",
+      "nameZh": "荷叶边裙摆",
+      "group": "body",
+      "zIndex": 10,
+      "pivot": [
+        871.5,
+        963.76
+      ],
+      "meshCols": 16,
+      "meshRows": 14,
+      "src": "./characters/lop-demon-maid/parts/skirt_pleated.png",
+      "bounds": {
+        "x": 470,
+        "y": 931,
+        "w": 801,
+        "h": 546
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "body_waist_belt",
+      "name": "Cross Waist Belt",
+      "nameZh": "十字束腰带",
+      "group": "body",
+      "zIndex": 11,
+      "pivot": [
+        871.5,
+        961.5
+      ],
+      "meshCols": 10,
+      "meshRows": 6,
+      "src": "./characters/lop-demon-maid/parts/body_waist_belt.png",
+      "bounds": {
+        "x": 729,
+        "y": 892,
+        "w": 274,
+        "h": 139
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "jacket_torso",
+      "name": "Sailor Capelet",
+      "nameZh": "水手披肩领",
+      "group": "body",
+      "zIndex": 12,
+      "pivot": [
+        871.5,
+        582.22
+      ],
+      "meshCols": 14,
+      "meshRows": 12,
+      "src": "./characters/lop-demon-maid/parts/jacket_torso.png",
+      "bounds": {
+        "x": 718,
+        "y": 541,
+        "w": 317,
+        "h": 229
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "ribbon_chest",
+      "name": "Silver Bell",
+      "nameZh": "银铃领结",
+      "group": "accessory",
+      "zIndex": 13,
+      "pivot": [
+        871.5,
+        588.44
+      ],
+      "meshCols": 8,
+      "meshRows": 10,
+      "src": "./characters/lop-demon-maid/parts/ribbon_chest.png",
+      "bounds": {
+        "x": 829,
+        "y": 575,
+        "w": 80,
+        "h": 112
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "head_fin_R",
+      "name": "Right Lop Ear",
+      "nameZh": "右垂耳",
+      "group": "accessory",
+      "zIndex": 14,
+      "pivot": [
+        627.76,
+        282.36
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "./characters/lop-demon-maid/parts/head_fin_R.png",
+      "bounds": {
+        "x": 296,
+        "y": 237,
+        "w": 377,
+        "h": 324
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "head_fin_L",
+      "name": "Left Lop Ear",
+      "nameZh": "左垂耳",
+      "group": "accessory",
+      "zIndex": 15,
+      "pivot": [
+        1104.24,
+        282.22
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "./characters/lop-demon-maid/parts/head_fin_L.png",
+      "bounds": {
+        "x": 1059,
+        "y": 237,
+        "w": 377,
+        "h": 323
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "prop_hat_horn_R",
+      "name": "Right Horn",
+      "nameZh": "右恶魔角",
+      "group": "head",
+      "zIndex": 16,
+      "pivot": [
+        725.4,
+        208
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/lop-demon-maid/parts/prop_hat_horn_R.png",
+      "bounds": {
+        "x": 585,
+        "y": 72,
+        "w": 180,
+        "h": 170
+      },
+      "visible": true,
+      "opacity": 1,
+      "attach": "head"
+    },
+    {
+      "id": "prop_hat_horn_L",
+      "name": "Left Horn",
+      "nameZh": "左恶魔角",
+      "group": "head",
+      "zIndex": 17,
+      "pivot": [
+        1005.6,
+        208.2
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/lop-demon-maid/parts/prop_hat_horn_L.png",
+      "bounds": {
+        "x": 966,
+        "y": 73,
+        "w": 180,
+        "h": 169
+      },
+      "visible": true,
+      "opacity": 1,
+      "attach": "head"
+    },
+    {
+      "id": "face_base",
+      "name": "Face Base",
+      "nameZh": "脸底",
+      "group": "head",
+      "zIndex": 18,
+      "pivot": [
+        871.5,
+        346
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "./characters/lop-demon-maid/parts/face_base.png",
+      "bounds": {
+        "x": 656,
+        "y": 156,
+        "w": 431,
+        "h": 380
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "nose",
+      "name": "Nose",
+      "nameZh": "鼻子",
+      "group": "face",
+      "zIndex": 19,
+      "pivot": [
+        868,
+        426
+      ],
+      "meshCols": 2,
+      "meshRows": 2,
+      "src": "./characters/lop-demon-maid/parts/nose.png",
+      "bounds": {
+        "x": 862,
+        "y": 420,
+        "w": 12,
+        "h": 12
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_sclera",
+      "name": "Right Sclera",
+      "nameZh": "右眼白",
+      "group": "face",
+      "zIndex": 20,
+      "pivot": [
+        785,
+        367
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/lop-demon-maid/parts/eye_R_sclera.png",
+      "bounds": {
+        "x": 727,
+        "y": 308,
+        "w": 116,
+        "h": 118
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_sclera",
+      "name": "Left Sclera",
+      "nameZh": "左眼白",
+      "group": "face",
+      "zIndex": 21,
+      "pivot": [
+        948.5,
+        367
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/lop-demon-maid/parts/eye_L_sclera.png",
+      "bounds": {
+        "x": 891,
+        "y": 308,
+        "w": 115,
+        "h": 118
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_iris",
+      "name": "Right Iris",
+      "nameZh": "右十字虹膜",
+      "group": "face",
+      "zIndex": 22,
+      "pivot": [
+        792,
+        364
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/lop-demon-maid/parts/eye_R_iris.png",
+      "bounds": {
+        "x": 752,
+        "y": 312,
+        "w": 80,
+        "h": 104
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_iris",
+      "name": "Left Iris",
+      "nameZh": "左粉瞳虹膜",
+      "group": "face",
+      "zIndex": 23,
+      "pivot": [
+        942,
+        364
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/lop-demon-maid/parts/eye_L_iris.png",
+      "bounds": {
+        "x": 902,
+        "y": 312,
+        "w": 80,
+        "h": 104
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_highlight_sub",
+      "name": "Left Sub Highlight",
+      "nameZh": "左眼副高光",
+      "group": "face",
+      "zIndex": 24,
+      "pivot": [
+        943,
+        395.5
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/lop-demon-maid/parts/eye_L_highlight_sub.png",
+      "bounds": {
+        "x": 919,
+        "y": 380,
+        "w": 48,
+        "h": 31
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_highlight_main",
+      "name": "Left Main Highlight",
+      "nameZh": "左眼主高光",
+      "group": "face",
+      "zIndex": 25,
+      "pivot": [
+        941,
+        336.5
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/lop-demon-maid/parts/eye_L_highlight_main.png",
+      "bounds": {
+        "x": 920,
+        "y": 320,
+        "w": 42,
+        "h": 33
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_starry",
+      "name": "Right Starry",
+      "nameZh": "右星星眼",
+      "group": "face",
+      "zIndex": 26,
+      "pivot": [
+        795,
+        367.5
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/lop-demon-maid/parts/eye_R_starry.png",
+      "bounds": {
+        "x": 730,
+        "y": 284,
+        "w": 130,
+        "h": 167
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_starry",
+      "name": "Left Starry",
+      "nameZh": "左星星眼",
+      "group": "face",
+      "zIndex": 27,
+      "pivot": [
+        951,
+        366.5
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/lop-demon-maid/parts/eye_L_starry.png",
+      "bounds": {
+        "x": 886,
+        "y": 283,
+        "w": 130,
+        "h": 167
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_lashes_lower",
+      "name": "Right Lower Lash",
+      "nameZh": "右下睫毛",
+      "group": "face",
+      "zIndex": 28,
+      "pivot": [
+        783,
+        417.5
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/lop-demon-maid/parts/eye_R_lashes_lower.png",
+      "bounds": {
+        "x": 748,
+        "y": 408,
+        "w": 70,
+        "h": 19
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_lashes_lower",
+      "name": "Left Lower Lash",
+      "nameZh": "左下睫毛",
+      "group": "face",
+      "zIndex": 29,
+      "pivot": [
+        951,
+        417.5
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/lop-demon-maid/parts/eye_L_lashes_lower.png",
+      "bounds": {
+        "x": 916,
+        "y": 408,
+        "w": 70,
+        "h": 19
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_lashes_upper",
+      "name": "Right Upper Lash",
+      "nameZh": "右上睫毛",
+      "group": "face",
+      "zIndex": 30,
+      "pivot": [
+        768.5,
+        357.5
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/lop-demon-maid/parts/eye_R_lashes_upper.png",
+      "bounds": {
+        "x": 699,
+        "y": 297,
+        "w": 139,
+        "h": 121
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_lashes_upper",
+      "name": "Left Upper Lash",
+      "nameZh": "左上睫毛",
+      "group": "face",
+      "zIndex": 31,
+      "pivot": [
+        965.5,
+        357.5
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/lop-demon-maid/parts/eye_L_lashes_upper.png",
+      "bounds": {
+        "x": 895,
+        "y": 297,
+        "w": 141,
+        "h": 121
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_crease",
+      "name": "Right Crease",
+      "nameZh": "右双眼皮",
+      "group": "face",
+      "zIndex": 32,
+      "pivot": [
+        804,
+        299
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/lop-demon-maid/parts/eye_R_crease.png",
+      "bounds": {
+        "x": 778,
+        "y": 290,
+        "w": 52,
+        "h": 18
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_crease",
+      "name": "Left Crease",
+      "nameZh": "左双眼皮",
+      "group": "face",
+      "zIndex": 33,
+      "pivot": [
+        931,
+        299.5
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/lop-demon-maid/parts/eye_L_crease.png",
+      "bounds": {
+        "x": 906,
+        "y": 290,
+        "w": 50,
+        "h": 19
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_closed",
+      "name": "Right Closed Eye",
+      "nameZh": "右闭眼",
+      "group": "face",
+      "zIndex": 34,
+      "pivot": [
+        769.5,
+        385.5
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/lop-demon-maid/parts/eye_R_closed.png",
+      "bounds": {
+        "x": 703,
+        "y": 361,
+        "w": 133,
+        "h": 49
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_closed",
+      "name": "Left Closed Eye",
+      "nameZh": "左闭眼",
+      "group": "face",
+      "zIndex": 35,
+      "pivot": [
+        965.5,
+        385.5
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/lop-demon-maid/parts/eye_L_closed.png",
+      "bounds": {
+        "x": 899,
+        "y": 361,
+        "w": 133,
+        "h": 49
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_cavity",
+      "name": "Mouth Cavity",
+      "nameZh": "口腔",
+      "group": "face",
+      "zIndex": 36,
+      "pivot": [
+        870,
+        473.5
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/lop-demon-maid/parts/mouth_cavity.png",
+      "bounds": {
+        "x": 829,
+        "y": 443,
+        "w": 82,
+        "h": 61
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_tongue",
+      "name": "Mouth Tongue",
+      "nameZh": "舌头",
+      "group": "face",
+      "zIndex": 37,
+      "pivot": [
+        869.5,
+        490
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/lop-demon-maid/parts/mouth_tongue.png",
+      "bounds": {
+        "x": 831,
+        "y": 466,
+        "w": 77,
+        "h": 48
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_teeth",
+      "name": "Mouth Teeth",
+      "nameZh": "上牙",
+      "group": "face",
+      "zIndex": 38,
+      "pivot": [
+        870,
+        451.5
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/lop-demon-maid/parts/mouth_teeth.png",
+      "bounds": {
+        "x": 843,
+        "y": 440,
+        "w": 54,
+        "h": 23
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_lip_open",
+      "name": "Open Mouth Lip",
+      "nameZh": "张嘴唇线",
+      "group": "face",
+      "zIndex": 39,
+      "pivot": [
+        870,
+        473.5
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/lop-demon-maid/parts/mouth_lip_open.png",
+      "bounds": {
+        "x": 828,
+        "y": 442,
+        "w": 84,
+        "h": 63
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_pout",
+      "name": "Pout Mouth",
+      "nameZh": "嘟嘴",
+      "group": "face",
+      "zIndex": 40,
+      "pivot": [
+        869,
+        463.5
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/lop-demon-maid/parts/mouth_pout.png",
+      "bounds": {
+        "x": 837,
+        "y": 436,
+        "w": 64,
+        "h": 55
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_closed",
+      "name": "Closed Mouth",
+      "nameZh": "闭嘴微笑",
+      "group": "face",
+      "zIndex": 41,
+      "pivot": [
+        868.5,
+        465
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/lop-demon-maid/parts/mouth_closed.png",
+      "bounds": {
+        "x": 840,
+        "y": 456,
+        "w": 57,
+        "h": 18
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_R",
+      "name": "Right Brow",
+      "nameZh": "右眉",
+      "group": "face",
+      "zIndex": 42,
+      "pivot": [
+        772,
+        268
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./characters/lop-demon-maid/parts/brow_R.png",
+      "bounds": {
+        "x": 717,
+        "y": 242,
+        "w": 110,
+        "h": 52
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_L",
+      "name": "Left Brow",
+      "nameZh": "左眉",
+      "group": "face",
+      "zIndex": 43,
+      "pivot": [
+        962.5,
+        268
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./characters/lop-demon-maid/parts/brow_L.png",
+      "bounds": {
+        "x": 907,
+        "y": 242,
+        "w": 111,
+        "h": 52
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "expr_surprised",
+      "name": "Surprised Face Overlay",
+      "nameZh": "惊讶表情",
+      "group": "face",
+      "zIndex": 44,
+      "pivot": [
+        867.5,
+        372
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "./characters/lop-demon-maid/parts/expr_surprised.png",
+      "bounds": {
+        "x": 724,
+        "y": 230,
+        "w": 287,
+        "h": 284
+      },
+      "visible": false,
+      "opacity": 1
+    },
+    {
+      "id": "expr_happy_xd",
+      "name": "Happy XD Face Overlay",
+      "nameZh": "高兴表情",
+      "group": "face",
+      "zIndex": 45,
+      "pivot": [
+        869.5,
+        383
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "./characters/lop-demon-maid/parts/expr_happy_xd.png",
+      "bounds": {
+        "x": 708,
+        "y": 265,
+        "w": 323,
+        "h": 236
+      },
+      "visible": false,
+      "opacity": 1
+    },
+    {
+      "id": "expr_disgust",
+      "name": "Disgust Jitome Overlay",
+      "nameZh": "嫌弃表情",
+      "group": "face",
+      "zIndex": 46,
+      "pivot": [
+        872,
+        333
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "./characters/lop-demon-maid/parts/expr_disgust.png",
+      "bounds": {
+        "x": 665,
+        "y": 198,
+        "w": 414,
+        "h": 270
+      },
+      "visible": false,
+      "opacity": 1
+    },
+    {
+      "id": "expr_craving",
+      "name": "Craving Drool Overlay",
+      "nameZh": "渴望表情",
+      "group": "face",
+      "zIndex": 47,
+      "pivot": [
+        872,
+        376.5
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "./characters/lop-demon-maid/parts/expr_craving.png",
+      "bounds": {
+        "x": 665,
+        "y": 254,
+        "w": 414,
+        "h": 245
+      },
+      "visible": false,
+      "opacity": 1
+    },
+    {
+      "id": "expr_cheer",
+      "name": "Cheer Laugh Overlay",
+      "nameZh": "欢呼大笑表情",
+      "group": "face",
+      "zIndex": 48,
+      "pivot": [
+        868.5,
+        380
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "./characters/lop-demon-maid/parts/expr_cheer.png",
+      "bounds": {
+        "x": 724,
+        "y": 256,
+        "w": 289,
+        "h": 248
+      },
+      "visible": false,
+      "opacity": 1
+    },
+    {
+      "id": "expr_cheers_dizzy",
+      "name": "Cheers Dizzy Overlay",
+      "nameZh": "微醺举杯表情",
+      "group": "face",
+      "zIndex": 49,
+      "pivot": [
+        871,
+        366.5
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "./characters/lop-demon-maid/parts/expr_cheers_dizzy.png",
+      "bounds": {
+        "x": 696,
+        "y": 248,
+        "w": 350,
+        "h": 237
+      },
+      "visible": false,
+      "opacity": 1
+    },
+    {
+      "id": "expr_drink_shot",
+      "name": "Drink Shot Overlay",
+      "nameZh": "仰头干杯表情",
+      "group": "face",
+      "zIndex": 50,
+      "pivot": [
+        871,
+        362.5
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "./characters/lop-demon-maid/parts/expr_drink_shot.png",
+      "bounds": {
+        "x": 707,
+        "y": 290,
+        "w": 328,
+        "h": 145
+      },
+      "visible": false,
+      "opacity": 1
+    },
+    {
+      "id": "expr_cheers_happy",
+      "name": "Cheers Happy Drool Overlay",
+      "nameZh": "醉笑举杯表情",
+      "group": "face",
+      "zIndex": 51,
+      "pivot": [
+        871,
+        371.5
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "./characters/lop-demon-maid/parts/expr_cheers_happy.png",
+      "bounds": {
+        "x": 702,
+        "y": 264,
+        "w": 338,
+        "h": 215
+      },
+      "visible": false,
+      "opacity": 1
+    },
+    {
+      "id": "expr_tipsy_smug",
+      "name": "Tipsy Smug Overlay",
+      "nameZh": "醉眼背手表情",
+      "group": "face",
+      "zIndex": 52,
+      "pivot": [
+        871,
+        384.5
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "./characters/lop-demon-maid/parts/expr_tipsy_smug.png",
+      "bounds": {
+        "x": 706,
+        "y": 304,
+        "w": 330,
+        "h": 161
+      },
+      "visible": false,
+      "opacity": 1
+    },
+    {
+      "id": "expr_dizzy_flail",
+      "name": "Dizzy Flail Overlay",
+      "nameZh": "晕眩抓狂表情",
+      "group": "face",
+      "zIndex": 53,
+      "pivot": [
+        871,
+        392
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "./characters/lop-demon-maid/parts/expr_dizzy_flail.png",
+      "bounds": {
+        "x": 701,
+        "y": 326,
+        "w": 340,
+        "h": 132
+      },
+      "visible": false,
+      "opacity": 1
+    },
+    {
+      "id": "expr_panic_claws",
+      "name": "Panic Claws Overlay",
+      "nameZh": "崩溃惊恐表情",
+      "group": "face",
+      "zIndex": 54,
+      "pivot": [
+        871,
+        364
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "./characters/lop-demon-maid/parts/expr_panic_claws.png",
+      "bounds": {
+        "x": 702,
+        "y": 212,
+        "w": 338,
+        "h": 304
+      },
+      "visible": false,
+      "opacity": 1
+    },
+    {
+      "id": "expr_vibe_pump",
+      "name": "Vibe Pump Overlay",
+      "nameZh": "摇摆打气表情",
+      "group": "face",
+      "zIndex": 55,
+      "pivot": [
+        871,
+        382.5
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "./characters/lop-demon-maid/parts/expr_vibe_pump.png",
+      "bounds": {
+        "x": 704,
+        "y": 256,
+        "w": 334,
+        "h": 253
+      },
+      "visible": false,
+      "opacity": 1
+    },
+    {
+      "id": "expr_smile_behind",
+      "name": "Smile Behind Overlay",
+      "nameZh": "眯眼背手表情",
+      "group": "face",
+      "zIndex": 56,
+      "pivot": [
+        871,
+        373.5
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "./characters/lop-demon-maid/parts/expr_smile_behind.png",
+      "bounds": {
+        "x": 706,
+        "y": 280,
+        "w": 330,
+        "h": 187
+      },
+      "visible": false,
+      "opacity": 1
+    },
+    {
+      "id": "expr_soul_drain",
+      "name": "Soul Drain Overlay",
+      "nameZh": "灵魂出窍表情",
+      "group": "face",
+      "zIndex": 57,
+      "pivot": [
+        871.5,
+        837.5
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "./characters/lop-demon-maid/parts/expr_soul_drain.png",
+      "bounds": {
+        "x": 793,
+        "y": 332,
+        "w": 157,
+        "h": 1011
+      },
+      "visible": false,
+      "opacity": 1
+    },
+    {
+      "id": "arm_cheers_R",
+      "name": "Right Cheers Glass Arm",
+      "nameZh": "举杯右手",
+      "group": "body",
+      "zIndex": 2,
+      "pivot": [
+        627.5,
+        712.0
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "./characters/lop-demon-maid/parts/arm_cheers_R.png",
+      "bounds": {
+        "x": 466,
+        "y": 525,
+        "w": 323,
+        "h": 374
+      },
+      "visible": false,
+      "opacity": 1,
+      "side": "R"
+    },
+    {
+      "id": "arm_drink_R",
+      "name": "Right Drinking Arm",
+      "nameZh": "干杯右手",
+      "group": "body",
+      "zIndex": 59,
+      "pivot": [
+        685.0,
+        594.5
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "./characters/lop-demon-maid/parts/arm_drink_R.png",
+      "bounds": {
+        "x": 471,
+        "y": 432,
+        "w": 428,
+        "h": 325
+      },
+      "visible": false,
+      "opacity": 1,
+      "side": "R"
+    },
+    {
+      "id": "arm_claw_R",
+      "name": "Right Panic Claw Arm",
+      "nameZh": "惊恐右爪手",
+      "group": "body",
+      "zIndex": 2,
+      "pivot": [
+        618.5,
+        795.0
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "./characters/lop-demon-maid/parts/arm_claw_R.png",
+      "bounds": {
+        "x": 442,
+        "y": 565,
+        "w": 353,
+        "h": 460
+      },
+      "visible": false,
+      "opacity": 1,
+      "side": "R"
+    },
+    {
+      "id": "arm_claw_L",
+      "name": "Left Panic Claw Arm",
+      "nameZh": "惊恐左爪手",
+      "group": "body",
+      "zIndex": 3,
+      "pivot": [
+        1112.0,
+        794.5
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "./characters/lop-demon-maid/parts/arm_claw_L.png",
+      "bounds": {
+        "x": 953,
+        "y": 524,
+        "w": 318,
+        "h": 541
+      },
+      "visible": false,
+      "opacity": 1,
+      "side": "L"
+    },
+    {
+      "id": "arm_fist_R",
+      "name": "Right Clenched Fist Arm",
+      "nameZh": "打气右拳手",
+      "group": "body",
+      "zIndex": 2,
+      "pivot": [
+        617.5,
+        775.5
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "./characters/lop-demon-maid/parts/arm_fist_R.png",
+      "bounds": {
+        "x": 436,
+        "y": 590,
+        "w": 363,
+        "h": 371
+      },
+      "visible": false,
+      "opacity": 1,
+      "side": "R"
+    },
+    {
+      "id": "arm_fist_L",
+      "name": "Left Clenched Fist Arm",
+      "nameZh": "打气左拳手",
+      "group": "body",
+      "zIndex": 3,
+      "pivot": [
+        1122.0,
+        774.5
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "./characters/lop-demon-maid/parts/arm_fist_L.png",
+      "bounds": {
+        "x": 943,
+        "y": 582,
+        "w": 358,
+        "h": 385
+      },
+      "visible": false,
+      "opacity": 1,
+      "side": "L"
+    },
+    {
+      "id": "arm_mic_R",
+      "name": "Right Pink Mic Arm",
+      "nameZh": "粉麦右手",
+      "group": "body",
+      "zIndex": 64,
+      "pivot": [
+        698.5,
+        720.5
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "./characters/lop-demon-maid/parts/arm_mic_R.png",
+      "bounds": {
+        "x": 528,
+        "y": 469,
+        "w": 341,
+        "h": 503
+      },
+      "visible": false,
+      "opacity": 1,
+      "side": "R"
+    },
+    {
+      "id": "arm_glass_L",
+      "name": "Left Wine Glass Arm",
+      "nameZh": "酒杯左手",
+      "group": "body",
+      "zIndex": 3,
+      "pivot": [
+        1212.5,
+        788.5
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "./characters/lop-demon-maid/parts/arm_glass_L.png",
+      "bounds": {
+        "x": 988,
+        "y": 568,
+        "w": 449,
+        "h": 441
+      },
+      "visible": false,
+      "opacity": 1,
+      "side": "L"
+    },
+    {
+      "id": "arm_behind_R",
+      "name": "Behind-Back Right Arm",
+      "nameZh": "背手右臂",
+      "group": "body",
+      "zIndex": 2,
+      "pivot": [
+        673.5,
+        830.0
+      ],
+      "meshCols": 2,
+      "meshRows": 2,
+      "src": "./characters/lop-demon-maid/parts/arm_behind_R.png",
+      "bounds": {
+        "x": 578,
+        "y": 571,
+        "w": 191,
+        "h": 518
+      },
+      "visible": false,
+      "opacity": 1,
+      "attach": [
+        698,
+        668
+      ],
+      "side": "R"
+    },
+    {
+      "id": "arm_behind_L",
+      "name": "Behind-Back Left Arm",
+      "nameZh": "背手左臂",
+      "group": "body",
+      "zIndex": 3,
+      "pivot": [
+        1067.5,
+        833.5
+      ],
+      "meshCols": 3,
+      "meshRows": 2,
+      "src": "./characters/lop-demon-maid/parts/arm_behind_L.png",
+      "bounds": {
+        "x": 981,
+        "y": 578,
+        "w": 173,
+        "h": 511
+      },
+      "visible": false,
+      "opacity": 1,
+      "attach": [
+        1042,
+        668
+      ],
+      "side": "L"
+    },
+    {
+      "id": "hair_side_R",
+      "name": "Right Side Hair",
+      "nameZh": "右鬓发",
+      "group": "hair",
+      "zIndex": 68,
+      "pivot": [
+        740.4,
+        202.9
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/lop-demon-maid/parts/hair_side_R.png",
+      "bounds": {
+        "x": 571,
+        "y": 167,
+        "w": 242,
+        "h": 359
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_side_L",
+      "name": "Left Side Hair",
+      "nameZh": "左鬓发",
+      "group": "hair",
+      "zIndex": 69,
+      "pivot": [
+        994.1,
+        205
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/lop-demon-maid/parts/hair_side_L.png",
+      "bounds": {
+        "x": 923,
+        "y": 169,
+        "w": 237,
+        "h": 360
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_bangs",
+      "name": "Front Bangs",
+      "nameZh": "前刘海",
+      "group": "hair",
+      "zIndex": 70,
+      "pivot": [
+        871.5,
+        91.88
+      ],
+      "meshCols": 14,
+      "meshRows": 12,
+      "src": "./characters/lop-demon-maid/parts/hair_bangs.png",
+      "bounds": {
+        "x": 631,
+        "y": 56,
+        "w": 470,
+        "h": 299
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "bar_table",
+      "name": "Bar Table",
+      "nameZh": "酒桌",
+      "group": "accessory",
+      "zIndex": 100,
+      "pivot": [
+        876,
+        2336
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "./characters/lop-demon-maid/extras/bar_table.png",
+      "bounds": {
+        "x": 0,
+        "y": 1776,
+        "w": 1752,
+        "h": 560
+      },
+      "visible": false,
+      "opacity": 1
+    }
+  ],
+  "armSwing": {
+    "in": 0.56,
+    "out": 1.2
+  }
+}
