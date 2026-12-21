@@ -707,7 +707,19 @@ export function createMotion({ rig: RIG, images: IMAGES, extras: EXTRAS_IMGS, ct
       const yEnd = Math.min(b.y + b.h, 910);
       const topH = Math.max(0, yStart - b.y);
       if (topH > 0) {
-        ctx.drawImage(bustImg, 0, 0, imgW, Math.min(imgH, (topH + 1) * ratioY), b.x, b.y, b.w, topH + 1);
+        // Stretch only the upper neck. The collar is the fixed edge of this transform.
+        const collar = 523;
+        const neckHeight = collar - b.y;
+        const lift = Math.max(0, ht.pitch) * 0.94 + Math.max(0, -actionHeadDipY);
+        const follow = ht.yaw * 0.53;
+        ctx.save();
+        ctx.translate(0, collar);
+        ctx.transform(1, 0, -follow / neckHeight, 1 + lift / neckHeight, 0, 0);
+        ctx.drawImage(bustImg, 0, 0, imgW, neckHeight * ratioY, b.x, -neckHeight, b.w, neckHeight);
+        ctx.restore();
+        const torsoHeight = topH + 1 - neckHeight;
+        ctx.drawImage(bustImg, 0, (neckHeight - 1) * ratioY, imgW, (torsoHeight + 1) * ratioY,
+          b.x, collar - 1, b.w, torsoHeight + 1);
       }
       ctx.imageSmoothingEnabled = true;
       ctx.imageSmoothingQuality = 'high';
